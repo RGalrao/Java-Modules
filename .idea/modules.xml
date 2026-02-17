@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/0 - Exercicios.iml" filepath="$PROJECT_DIR$/0 - Exercicios/0 - Exercicios.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1 - Variables/1 - Variables.iml" filepath="$PROJECT_DIR$/1 - Variables/1 - Variables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/10 - For Loops/10 - For Loops.iml" filepath="$PROJECT_DIR$/10 - For Loops/10 - For Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/11 - Nested Loops/11 - Nested Loops.iml" filepath="$PROJECT_DIR$/11 - Nested Loops/11 - Nested Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/12 - Methods/12 - Methods.iml" filepath="$PROJECT_DIR$/12 - Methods/12 - Methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/13 - Overloaded Methods/13 - Overloaded Methods.iml" filepath="$PROJECT_DIR$/13 - Overloaded Methods/13 - Overloaded Methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/14 - Variable Scope/14 - Variable Scope.iml" filepath="$PROJECT_DIR$/14 - Variable Scope/14 - Variable Scope.iml" />
+      <module fileurl="file://$PROJECT_DIR$/14.1 - Bank System/14.1 - Bank System.iml" filepath="$PROJECT_DIR$/14.1 - Bank System/14.1 - Bank System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/15 - Arrays/15 - Arrays.iml" filepath="$PROJECT_DIR$/15 - Arrays/15 - Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/16 - Varargs/16 - Varargs.iml" filepath="$PROJECT_DIR$/16 - Varargs/16 - Varargs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/17 - 2D Arrays/17 - 2D Arrays.iml" filepath="$PROJECT_DIR$/17 - 2D Arrays/17 - 2D Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/17.1 - Quizz Game/17.1 - Quizz Game.iml" filepath="$PROJECT_DIR$/0 - Exercicios/17.1 - Quizz Game/17.1 - Quizz Game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/17.2 - Rock paper scissors/17.2 - Rock paper sissors.iml" filepath="$PROJECT_DIR$/0 - Exercicios/17.2 - Rock paper scissors/17.2 - Rock paper sissors.iml" />
+      <module fileurl="file://$PROJECT_DIR$/18 - Objects/18 - Objects.iml" filepath="$PROJECT_DIR$/18 - Objects/18 - Objects.iml" />
+      <module fileurl="file://$PROJECT_DIR$/19 - Constructor/19 - Constructor.iml" filepath="$PROJECT_DIR$/19 - Constructor/19 - Constructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2 - Scanner/2 - Scanner.iml" filepath="$PROJECT_DIR$/2 - Scanner/2 - Scanner.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/2.1 - Mad Libs Game/2.1 - Mad Libs Game.iml" filepath="$PROJECT_DIR$/0 - Exercicios/2.1 - Mad Libs Game/2.1 - Mad Libs Game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/2.2 - Shopping Cart/2.2 - Shopping Cart.iml" filepath="$PROJECT_DIR$/0 - Exercicios/2.2 - Shopping Cart/2.2 - Shopping Cart.iml" />
+      <module fileurl="file://$PROJECT_DIR$/20 - Overloaded Constructors/20 - Overloaded Constructors.iml" filepath="$PROJECT_DIR$/20 - Overloaded Constructors/20 - Overloaded Constructors.iml" />
+      <module fileurl="file://$PROJECT_DIR$/21 - Array of Objects/21 - Array of Objects.iml" filepath="$PROJECT_DIR$/21 - Array of Objects/21 - Array of Objects.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3 - Random/3 - Random.iml" filepath="$PROJECT_DIR$/3 - Random/3 - Random.iml" />
+      <module fileurl="file://$PROJECT_DIR$/31 - Runtime-Dynamic Polymorphism/31 - Runtime-Dynamic Polymorphism.iml" filepath="$PROJECT_DIR$/31 - Runtime-Dynamic Polymorphism/31 - Runtime-Dynamic Polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/32 - GETTERS e SETTERS/32 - GETTERS e SETTERS.iml" filepath="$PROJECT_DIR$/32 - GETTERS e SETTERS/32 - GETTERS e SETTERS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/33 - Aggregation/33 - Aggregation.iml" filepath="$PROJECT_DIR$/33 - Aggregation/33 - Aggregation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/34 - Composition/34 - Composition.iml" filepath="$PROJECT_DIR$/34 - Composition/34 - Composition.iml" />
+      <module fileurl="file://$PROJECT_DIR$/35 - Wrapper Classes/35 - Wrapper Classes.iml" filepath="$PROJECT_DIR$/35 - Wrapper Classes/35 - Wrapper Classes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/36 - Array Lists/36 - Array Lists.iml" filepath="$PROJECT_DIR$/36 - Array Lists/36 - Array Lists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/36.1 - Array List Ex/36.1 - Array List Ex.iml" filepath="$PROJECT_DIR$/36.1 - Array List Ex/36.1 - Array List Ex.iml" />
+      <module fileurl="file://$PROJECT_DIR$/37 - Writing Files with Java/37 - Writing Files with Java.iml" filepath="$PROJECT_DIR$/37 - Writing Files with Java/37 - Writing Files with Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/38 - Read a file with Java/38 - Read a file with Java.iml" filepath="$PROJECT_DIR$/38 - Read a file with Java/38 - Read a file with Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/39 - Dates and Times/39 - Dates and Times.iml" filepath="$PROJECT_DIR$/39 - Dates and Times/39 - Dates and Times.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4 - Math/4 - Math.iml" filepath="$PROJECT_DIR$/4 - Math/4 - Math.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/4.1 - Math Ex Hipotenusa/4.1 - Math Ex Hipotenusa.iml" filepath="$PROJECT_DIR$/0 - Exercicios/4.1 - Math Ex Hipotenusa/4.1 - Math Ex Hipotenusa.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/4.2 - Math Ex Raio/4.2 - Math Ex Raio.iml" filepath="$PROJECT_DIR$/0 - Exercicios/4.2 - Math Ex Raio/4.2 - Math Ex Raio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/40 - Anonymous Class/40 - Anonymous Class.iml" filepath="$PROJECT_DIR$/40 - Anonymous Class/40 - Anonymous Class.iml" />
+      <module fileurl="file://$PROJECT_DIR$/41 - Timer and Timertasks/41 - Timer and Timertasks.iml" filepath="$PROJECT_DIR$/41 - Timer and Timertasks/41 - Timer and Timertasks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/42 - Generics/42 - Generics.iml" filepath="$PROJECT_DIR$/42 - Generics/42 - Generics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/43 - Hashmap/43 - Hashmap.iml" filepath="$PROJECT_DIR$/43 - Hashmap/43 - Hashmap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/44 - Enums/44 - Enums.iml" filepath="$PROJECT_DIR$/44 - Enums/44 - Enums.iml" />
+      <module fileurl="file://$PROJECT_DIR$/45 - Threading/45 - Threading.iml" filepath="$PROJECT_DIR$/45 - Threading/45 - Threading.iml" />
+      <module fileurl="file://$PROJECT_DIR$/46 - Multithreading/46 - Multithreading.iml" filepath="$PROJECT_DIR$/46 - Multithreading/46 - Multithreading.iml" />
+      <module fileurl="file://$PROJECT_DIR$/47 - Alarm Clock/47 - Alarm Clock.iml" filepath="$PROJECT_DIR$/47 - Alarm Clock/47 - Alarm Clock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/5 - Printf/5 - Printf.iml" filepath="$PROJECT_DIR$/5 - Printf/5 - Printf.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/5.1 - Compound Calc/5.1 - Compound Calc.iml" filepath="$PROJECT_DIR$/0 - Exercicios/5.1 - Compound Calc/5.1 - Compound Calc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/6 - Nested ifs/6 - Nested ifs.iml" filepath="$PROJECT_DIR$/6 - Nested ifs/6 - Nested ifs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/7 - Ternary Operator/7 - Ternary Operator.iml" filepath="$PROJECT_DIR$/7 - Ternary Operator/7 - Ternary Operator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/7.1 - Temp Converter/7.1 - Temp Converter.iml" filepath="$PROJECT_DIR$/0 - Exercicios/7.1 - Temp Converter/7.1 - Temp Converter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/8 - Enhanced Switch/8 - Enhanced Switch.iml" filepath="$PROJECT_DIR$/8 - Enhanced Switch/8 - Enhanced Switch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/9 - While Loops/9 - While Loops.iml" filepath="$PROJECT_DIR$/9 - While Loops/9 - While Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/9.1 - Guessing Game/9.1 - Guessing Game.iml" filepath="$PROJECT_DIR$/0 - Exercicios/9.1 - Guessing Game/9.1 - Guessing Game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/0 - Exercicios/Hangman - ArrayList/Hangman - ArrayList.iml" filepath="$PROJECT_DIR$/0 - Exercicios/Hangman - ArrayList/Hangman - ArrayList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java Modulos.iml" filepath="$PROJECT_DIR$/.idea/Java Modulos.iml" />
+    </modules>
+  </component>
+</project>
